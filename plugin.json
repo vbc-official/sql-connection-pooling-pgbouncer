@@ -1,0 +1,17 @@
+{
+  "name": "sql-connection-pooling-pgbouncer",
+  "displayName": "Database Connection Pooling Sizing and PgBouncer Configuration (Định cỡ Connection Pool và Cấu hình PgBouncer cho PostgreSQL)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sql-connection-pooling-pgbouncer",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Database Connection Pooling Sizing and PgBouncer Configuration | Định cỡ Connection Pool và Cấu hình PgBouncer cho PostgreSQL - Tính toán kích thước connection pool cho ứng dụng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sql-connection-pooling-pgbouncer (Định cỡ Connection Pool và Cấu hình PgBouncer cho PostgreSQL) to my current task",
+    "Validate inputs and checklist for sql-connection-pooling-pgbouncer"
+  ]
+}
